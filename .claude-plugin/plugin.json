@@ -1,0 +1,10 @@
+{
+  "name": "jauge-tokens",
+  "version": "0.1.0",
+  "description": "Jauge d'usage de tokens en direct au-dessus de la barre de saisie",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "Ibrxdn"
+  }
+}

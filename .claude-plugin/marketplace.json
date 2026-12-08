@@ -1,0 +1,6 @@
+{
+  "name": "jauge-tokens",
+  "description": "Jauges d'usage de tokens en direct pour Claude Code",
+  "owner": { "name": "Ibrxdn" },
+  "plugins": [{ "name": "jauge-tokens", "source": "./" }]
+}
